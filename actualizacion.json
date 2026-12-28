@@ -1,15 +1,15 @@
 {
-    "serie":  3,
-    "novedades":  "Nuevo launcher: cambia tu skin desde la pestaña Mi skin. Además, buscador de teclas en Controles.",
+    "serie":  4,
+    "novedades":  "El launcher ahora muestra la carga en su propia barra, sin ventanas de Prism.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "2fde6846ee0724dbe8bc9898fde40cb6675dcb110f7ae2d84b7da4461e560172",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-3.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-4.zip"
              },
     "launcher":  {
                      "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher.exe",
-                     "version":  "1.1.0.0",
-                     "sha256":  "7ee77231da4e9af7a7b36e5840fcfa44023b7c5fdb9a4226a280bae3cf9815d3"
+                     "version":  "1.2.0.0",
+                     "sha256":  "825110e1d20f5092026a1be912f88ce55695c69aba4ee34bb94f1d795dc83dd6"
                  }
 }
