@@ -1,16 +1,16 @@
 {
-    "serie":  15,
-    "novedades":  "Mundo de pruebas: ahora eliges en el launcher modo, dificultad, trucos, tipo de mundo, semilla, reglas, experimentos y paquetes de datos, o sigues uno que ya tenías. Al guardar y salir, Minecraft se cierra solo.",
+    "serie":  16,
+    "novedades":  "Launcher con diseño nuevo, animaciones y una apertura al abrirlo. Gasta menos memoria y casi nada de procesador. El mundo de pruebas ahora se llama Mundo Singleplayer, y si no habías elegido textura, se pone sola la x64. Y si algo falla, hay un botón para preparar el reporte.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "7a2ff73375429621762fd1183e0d388f44a3e981b9d3bf8eb5efe4ecacc060ea",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-15.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-16.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-15.exe",
-                     "version":  "1.10.0.0",
-                     "sha256":  "7f15b296fcd0a01def218925f010c9df59a9ed2dd4e9793aab108afcadaac269"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-16.exe",
+                     "version":  "1.11.0.0",
+                     "sha256":  "5ebb3b3deef446230be9e49e01ae595c01dcbcccf586211ae770eda26c5e1914"
                  },
     "guia":  {
                  "sha256":  "c03ac032661b6b6e0bf88278cef950486f909fe4eccbb71b6730d544640e84e1",
