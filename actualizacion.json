@@ -1,16 +1,16 @@
 {
-    "serie":  18,
-    "novedades":  "El launcher queda listo para la portada nueva animada.",
+    "serie":  19,
+    "novedades":  "La primera vez que se abre el launcher, una guía lleva paso a paso para jugar juntos.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "7a2ff73375429621762fd1183e0d388f44a3e981b9d3bf8eb5efe4ecacc060ea",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-18.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-19.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-18.exe",
-                     "version":  "1.13.0.0",
-                     "sha256":  "6a0ffd1bc84329adbad975a7f17e9e4fe7ec08e7ee8ee0d98b39f786175c5ea1"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-19.exe",
+                     "version":  "1.14.0.0",
+                     "sha256":  "b96cbd4a6a7d44a19c673f8728ab0a5de2fce6ba9a871a273877fb12215bc107"
                  },
     "reportes":  "https://script.google.com/macros/s/AKfycbxGCZotMvPUICrlgI_2ALsegoqV2PtA-dxWvp9Ld-x5AJtkucHECN12qqGvRoY6p-xQ/exec",
     "guia":  {
