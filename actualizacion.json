@@ -1,16 +1,16 @@
 {
-    "serie":  13,
-    "novedades":  "Al pulsar Desconectarse en el servidor, Minecraft se cierra solo. Los shaders Complementary vienen activados (F8 los apaga).",
+    "serie":  14,
+    "novedades":  "Nuevo botón «Mundo de pruebas (solo)»: un mundo tuyo en creativo para probar los mods. Al pulsar «Guardar y volver al menú», Minecraft se cierra solo.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
-                 "sha256":  "a9e4320c59a18c2deaae1d73a5a85f675d01ca91a9ba29b2bd84312df8bddfce",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-13.zip"
+                 "sha256":  "d2892054e632f7db146c688db94f465b1823ca2fa6cadf853e8abfb95b4e64a7",
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-14.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-13.exe",
-                     "version":  "1.8.0.0",
-                     "sha256":  "5c4df364e804011c5b7422861c16ccc8cddb7c9c1579b9e833905da8cb559e63"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-14.exe",
+                     "version":  "1.9.0.0",
+                     "sha256":  "0e8c49c2a9b70a034cda27da01a8da62ac3f372a9ff7d269ed4c93cc1deb878e"
                  },
     "guia":  {
                  "sha256":  "c03ac032661b6b6e0bf88278cef950486f909fe4eccbb71b6730d544640e84e1",
