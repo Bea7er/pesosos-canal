@@ -1,16 +1,16 @@
 {
-    "serie":  14,
-    "novedades":  "Nuevo botón «Mundo de pruebas (solo)»: un mundo tuyo en creativo para probar los mods. Al pulsar «Guardar y volver al menú», Minecraft se cierra solo.",
+    "serie":  15,
+    "novedades":  "Mundo de pruebas: ahora eliges en el launcher modo, dificultad, trucos, tipo de mundo, semilla, reglas, experimentos y paquetes de datos, o sigues uno que ya tenías. Al guardar y salir, Minecraft se cierra solo.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
-                 "sha256":  "d2892054e632f7db146c688db94f465b1823ca2fa6cadf853e8abfb95b4e64a7",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-14.zip"
+                 "sha256":  "7a2ff73375429621762fd1183e0d388f44a3e981b9d3bf8eb5efe4ecacc060ea",
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-15.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-14.exe",
-                     "version":  "1.9.0.0",
-                     "sha256":  "0e8c49c2a9b70a034cda27da01a8da62ac3f372a9ff7d269ed4c93cc1deb878e"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-15.exe",
+                     "version":  "1.10.0.0",
+                     "sha256":  "7f15b296fcd0a01def218925f010c9df59a9ed2dd4e9793aab108afcadaac269"
                  },
     "guia":  {
                  "sha256":  "c03ac032661b6b6e0bf88278cef950486f909fe4eccbb71b6730d544640e84e1",
