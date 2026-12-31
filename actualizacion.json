@@ -1,17 +1,18 @@
 {
-    "serie":  16,
-    "novedades":  "Launcher con diseño nuevo, animaciones y una apertura al abrirlo. Gasta menos memoria y casi nada de procesador. El mundo de pruebas ahora se llama Mundo Singleplayer, y si no habías elegido textura, se pone sola la x64. Y si algo falla, hay un botón para preparar el reporte.",
+    "serie":  17,
+    "novedades":  "Si el juego falla, ahora basta con pulsar \"Enviar reporte\": llega solo por correo, sin buscar archivos.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "7a2ff73375429621762fd1183e0d388f44a3e981b9d3bf8eb5efe4ecacc060ea",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-16.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-17.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-16.exe",
-                     "version":  "1.11.0.0",
-                     "sha256":  "5ebb3b3deef446230be9e49e01ae595c01dcbcccf586211ae770eda26c5e1914"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-17.exe",
+                     "version":  "1.12.0.0",
+                     "sha256":  "6442bcb993a3ffe90866a7ac531581f5da8969196bb18bb28b0c12f0d0f22f63"
                  },
+    "reportes":  "https://script.google.com/macros/s/AKfycbxGCZotMvPUICrlgI_2ALsegoqV2PtA-dxWvp9Ld-x5AJtkucHECN12qqGvRoY6p-xQ/exec",
     "guia":  {
                  "sha256":  "c03ac032661b6b6e0bf88278cef950486f909fe4eccbb71b6730d544640e84e1",
                  "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/guia-c03ac032.pdf"
