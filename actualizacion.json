@@ -1,16 +1,16 @@
 {
-    "serie":  11,
-    "novedades":  "La guía se abre dentro del launcher y se puede descargar. Las actualizaciones se instalan solas.",
+    "serie":  12,
+    "novedades":  "Al encender el servidor se ve una barra con el porcentaje.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "b8b645493d1642c92d903c82507c1617afef98f76c7bd863eb177586b50aa09e",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-11.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-12.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-11.exe",
-                     "version":  "1.6.0.0",
-                     "sha256":  "0db638dffbe9fcabb6a01d478b4505fdc12028d0957f9cb9669d89ea9765b2b2"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-12.exe",
+                     "version":  "1.7.0.0",
+                     "sha256":  "08d56c1cca0fb2007d86ba64f04f8e4de13d71531152b4c78c990f69b8260201"
                  },
     "guia":  {
                  "sha256":  "ff79aa9ae7c603c6ecb53d7fd8e5897ad5ca55dfd30ae9f2bbc2b7d3eda1333e",
