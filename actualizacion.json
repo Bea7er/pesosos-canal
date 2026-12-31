@@ -1,16 +1,16 @@
 {
-    "serie":  17,
-    "novedades":  "Si el juego falla, ahora basta con pulsar \"Enviar reporte\": llega solo por correo, sin buscar archivos.",
+    "serie":  18,
+    "novedades":  "El launcher queda listo para la portada nueva animada.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "7a2ff73375429621762fd1183e0d388f44a3e981b9d3bf8eb5efe4ecacc060ea",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-17.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-18.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-17.exe",
-                     "version":  "1.12.0.0",
-                     "sha256":  "6442bcb993a3ffe90866a7ac531581f5da8969196bb18bb28b0c12f0d0f22f63"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-18.exe",
+                     "version":  "1.13.0.0",
+                     "sha256":  "6a0ffd1bc84329adbad975a7f17e9e4fe7ec08e7ee8ee0d98b39f786175c5ea1"
                  },
     "reportes":  "https://script.google.com/macros/s/AKfycbxGCZotMvPUICrlgI_2ALsegoqV2PtA-dxWvp9Ld-x5AJtkucHECN12qqGvRoY6p-xQ/exec",
     "guia":  {
