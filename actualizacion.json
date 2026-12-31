@@ -1,16 +1,16 @@
 {
-    "serie":  8,
-    "novedades":  "Al pulsar Jugar entras directo al servidor, si está encendido.",
+    "serie":  9,
+    "novedades":  "Al pulsar Jugar entras directo al servidor.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "b8b645493d1642c92d903c82507c1617afef98f76c7bd863eb177586b50aa09e",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-8.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-9.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-8.exe",
-                     "version":  "1.5.1.0",
-                     "sha256":  "5f83d204efbc68d3bc95ab15833a8ec2f5de26de990e4b20dc27b86efee12da3"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-9.exe",
+                     "version":  "1.5.2.0",
+                     "sha256":  "718e1ce371fa599d1424611de62a746cbb70e23664f447f9adf61aa4ac584673"
                  },
     "guia":  {
                  "sha256":  "ff79aa9ae7c603c6ecb53d7fd8e5897ad5ca55dfd30ae9f2bbc2b7d3eda1333e",
