@@ -1,16 +1,16 @@
 {
-    "serie":  21,
-    "novedades":  "Un retoque en la portada.",
+    "serie":  22,
+    "novedades":  "Nueva animación en la portada.",
     "aviso":  "",
     "servidor":  "",
     "pack":  {
                  "sha256":  "7a2ff73375429621762fd1183e0d388f44a3e981b9d3bf8eb5efe4ecacc060ea",
-                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-21.zip"
+                 "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/pack-22.zip"
              },
     "launcher":  {
-                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-21.exe",
-                     "version":  "1.16.0.0",
-                     "sha256":  "27ce9ada5db9031be49b680470521b9c9764b31bbe156f59f70df168b1e8afc4"
+                     "url":  "https://raw.githubusercontent.com/Bea7er/pesosos-canal/main/PesososLauncher-22.exe",
+                     "version":  "1.17.0.0",
+                     "sha256":  "02aa42f0cc17d95a4f05a7d7604a5f612cde4f9498170c3cb1d321b63c1d0d42"
                  },
     "reportes":  "https://script.google.com/macros/s/AKfycbxGCZotMvPUICrlgI_2ALsegoqV2PtA-dxWvp9Ld-x5AJtkucHECN12qqGvRoY6p-xQ/exec",
     "guia":  {
